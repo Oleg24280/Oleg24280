@@ -1,16 +1,16 @@
-## Hi there 👋
+# Привет! Я Олег — разработчик проектов с ИИ
 
-<!--
-**Oleg24280/Oleg24280** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Создаю, проверяю и публикую веб-приложения и сервисы: от отладки сценариев до упаковки в Docker и развёртывания на сервере.
 
-Here are some ideas to get you started:
+## Проекты в портфолио
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Клиентский портал «Контур»
+Учебный веб-портал для работы с клиентскими заявками (роли Клиент и Оператор, разделение доступа, хранение данных в SQLite).
+- **Стек:** Python, HTML/CSS/JS, SQLite, Docker, Docker Compose
+- **Репозиторий и запуск:** [Oleg24280/kontur-portal](https://github.com)
+
+## Навыки и инструменты
+- Разработка, тестирование и отладка с ИИ-агентами
+- Контроль версий в Git и публикация на GitHub
+- Контейнеризация приложений (Docker, Docker Compose)
+- Развёртывание и настройка серверов (Linux VPS)
